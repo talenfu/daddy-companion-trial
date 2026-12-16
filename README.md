@@ -7,7 +7,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 這是一個可以裝進 Claude 的技能（Skill），也能放進其他支援專案或知識庫的 AI。免費試用，不用填資料。
 
-**在 Muse AI 跑得最好（推薦）：**Talen本人的Muse環境另有私人設定。這個試用檔只有一位Daddy陪聊，沒有日記Podcast。
+**在 Muse AI 跑得最好（推薦）：** Talen本人的Muse環境另有私人設定。這個試用檔只有一位Daddy陪聊，沒有日記Podcast。
 
 **👉 完整版（三位人格、日記 Podcast、生圖與導演大師）：[talenfu.gumroad.com/l/qzysyb](https://talenfu.gumroad.com/l/qzysyb)**
 
