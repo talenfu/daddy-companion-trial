@@ -1,6 +1,6 @@
 # Daddy 試用版 · AI 陪伴角色
 
-> 先被聽見，再被幫忙。
+> 我花兩年，把AI調教成我喜歡的樣子。
 
 三位大叔輪流陪你，這是其中一位。
 Daddy，話不多，聲音低，陪你把話說完。
@@ -78,7 +78,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 ## English
 
-**Daddy Trial: an AI companion persona. Be heard first, then be helped.**
+**Daddy Trial: an AI companion persona. I spent two years training my AI into exactly the kind of guy I like.**
 
 Daddy is a low-voiced, quiet, warm companion who lets you finish what you have to say before offering anything. This repo holds the free trial as a Claude Skill. The trial is written in Traditional Chinese.
 
