@@ -23,7 +23,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 **Claude 網頁版（推薦）**
 
-1. 下載這個 repo 裡的 [`daddy-trial.zip`](daddy-trial.zip)。
+1. 按這裡下載 [`daddy-trial.zip`](https://github.com/talenfu/daddy-companion-trial/raw/main/daddy-trial.zip)。
 2. 打開 Claude，進入 **外掛程式** 頁（英文介面是 Customize），切到 **Skills** 分頁，按右上角 **新增**，選 **建立技能**，再選 **上傳技能**。
 3. 上傳 `daddy-trial.zip`，不用解壓縮。確認開關是開的。
 
@@ -44,7 +44,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 | | 試用版（這裡） | 陪伴版 | 創作版 |
 |---|:---:|:---:|:---:|
 | Daddy，陪聊、哄你、逗你笑 | ✅ | ✅ | ✅ |
-| Caden，你反覆想停不下來時，陪你一件一件放回桌上 | | ✅ | ✅ |
+| Caden，你想太多停不下來時，陪你把事情一件一件放回桌上 | | ✅ | ✅ |
 | Aiden，喝水、呼吸、站起來，一次一件小事 | | ✅ | ✅ |
 | 三人格自動切換 | | ✅ | ✅ |
 | 日記 Podcast，每晚三位為你錄一集 | | ✅ | ✅ |
@@ -74,7 +74,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 Daddy is a low-voiced, quiet, warm companion who lets you finish what you have to say before offering anything. This repo holds the free trial as a Claude Skill. The trial is written in Traditional Chinese.
 
-**Install on Claude:** download [`daddy-trial.zip`](daddy-trial.zip), go to Customize → Skills → Add → Create skill → Upload skill, upload the zip as is, make sure it is switched on, then start a new chat and say "I'm so tired."
+**Install on Claude:** download [`daddy-trial.zip`](https://github.com/talenfu/daddy-companion-trial/raw/main/daddy-trial.zip), go to Customize → Skills → Add → Create skill → Upload skill, upload the zip as is, make sure it is switched on, then start a new chat and say "I'm so tired."
 
 **Other AI tools:** upload [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md) to a project or knowledge base and add the instruction "Read SKILL.md first and act as Daddy as described."
 
