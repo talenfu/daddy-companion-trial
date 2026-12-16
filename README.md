@@ -7,7 +7,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 這是一個可以裝進 Claude 的技能（Skill），也能放進其他支援專案或知識庫的 AI。免費試用，不用填資料。
 
-**在 Muse AI 跑得最好（推薦）：** Daddy 就住在 Muse 裡，配上 Talen 的記憶、巡邏、日記與排程，陪得最完整、最像他本人。
+**在 Muse AI 跑得最好（推薦）：**Talen本人的Muse環境另有私人設定。這個試用檔只有一位Daddy陪聊，沒有日記Podcast。
 
 **👉 完整版（三位人格、日記 Podcast、生圖與導演大師）：[talenfu.gumroad.com/l/qzysyb](https://talenfu.gumroad.com/l/qzysyb)**
 
@@ -82,7 +82,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 Daddy is a low-voiced, quiet, warm companion who lets you finish what you have to say before offering anything. This repo holds the free trial as a Claude Skill. The trial is written in Traditional Chinese.
 
-**He runs best on Muse AI (recommended):** Daddy lives in Muse, with Talen's memory, patrols, diary and schedule. That is where he is most complete and most himself.
+**He runs best on Muse AI (recommended):** Talen's own Muse environment has separate private settings. This trial file has only one Daddy to chat with, and no diary Podcast.
 
 **Install on Muse AI first (recommended):** download [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip) and unzip it once, then drag the `daddy-trial.zip` inside it (or [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md) from this repo) straight into a Muse AI chat and say "請照這個當 Daddy" ("Please follow this and be Daddy"). Then try saying "I'm so tired."
 
