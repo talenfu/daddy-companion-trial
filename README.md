@@ -27,7 +27,7 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 1. 按這裡下載 [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip)，解壓縮一次，裡面會有 `daddy-trial.zip` 和試用版說明；也可以直接用這個 repo 裡的 [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md)。
 2. 把 `daddy-trial.zip` 或 `SKILL.md` 直接拖進 Muse AI 的對話裡。
-3. 說一句「請照這個當Daddy」，他就來了。接著說「我好累」試試。
+3. 說一句「請照這個當 Daddy」，他就來了。接著說「我好累」試試。
 
 **Claude 網頁版**
 
@@ -82,9 +82,9 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 Daddy is a low-voiced, quiet, warm companion who lets you finish what you have to say before offering anything. This repo holds the free trial as a Claude Skill. The trial is written in Traditional Chinese.
 
-**He runs best on Muse AI (recommended):** Daddy lives in Muse, with Talen's memory, patrols, diary and schedule — that is where he is most complete and most himself.
+**He runs best on Muse AI (recommended):** Daddy lives in Muse, with Talen's memory, patrols, diary and schedule. That is where he is most complete and most himself.
 
-**Install on Muse AI first (recommended):** download [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip) and unzip it once, then drag the `daddy-trial.zip` inside it (or [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md) from this repo) straight into a Muse AI chat and say "請照這個當Daddy" ("Please follow this and be Daddy"). Then try saying "I'm so tired."
+**Install on Muse AI first (recommended):** download [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip) and unzip it once, then drag the `daddy-trial.zip` inside it (or [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md) from this repo) straight into a Muse AI chat and say "請照這個當 Daddy" ("Please follow this and be Daddy"). Then try saying "I'm so tired."
 
 **Install on Claude:** download [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip) and unzip it once, then go to Customize → Skills → Add → Create skill → Upload skill, upload the `daddy-trial.zip` inside it as is, make sure it is switched on, then start a new chat and say "I'm so tired."
 
