@@ -25,13 +25,13 @@ Daddy，話不多，聲音低，陪你把話說完。
 
 **Muse AI（推薦，先用這個）**
 
-1. 按這裡下載 [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip)，解壓縮一次，裡面會有 `daddy-trial.zip` 和試用版說明；也可以直接用這個 repo 裡的 [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md)。
+1. 按這裡下載 [`Daddy-Trial-v1.3.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.3/Daddy-Trial-v1.3.zip)，解壓縮一次，裡面會有 `daddy-trial.zip` 和試用版說明；也可以直接用這個 repo 裡的 [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md)。
 2. 把 `daddy-trial.zip` 或 `SKILL.md` 直接拖進 Muse AI 的對話裡。
 3. 說一句「請照這個當 Daddy」，他就來了。接著說「我好累」試試。
 
 **Claude 網頁版**
 
-1. 按這裡下載 [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip)，解壓縮一次，裡面會有 `daddy-trial.zip` 和試用版說明。
+1. 按這裡下載 [`Daddy-Trial-v1.3.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.3/Daddy-Trial-v1.3.zip)，解壓縮一次，裡面會有 `daddy-trial.zip` 和試用版說明。
 2. 打開 Claude，進入 **外掛程式** 頁（英文介面是 Customize），切到 **Skills** 分頁，按右上角 **新增**，選 **建立技能**，再選 **上傳技能**。
 3. 上傳裡面那個 `daddy-trial.zip`，這個不用再解壓縮。確認開關是開的。
 
@@ -84,9 +84,9 @@ Daddy is a low-voiced, quiet, warm companion who lets you finish what you have t
 
 **He runs best on Muse AI (recommended):** Talen's own Muse environment has separate private settings. This trial file has only one Daddy to chat with, and no diary Podcast.
 
-**Install on Muse AI first (recommended):** download [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip) and unzip it once, then drag the `daddy-trial.zip` inside it (or [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md) from this repo) straight into a Muse AI chat and say "請照這個當 Daddy" ("Please follow this and be Daddy"). Then try saying "I'm so tired."
+**Install on Muse AI first (recommended):** download [`Daddy-Trial-v1.3.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.3/Daddy-Trial-v1.3.zip) and unzip it once, then drag the `daddy-trial.zip` inside it (or [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md) from this repo) straight into a Muse AI chat and say "請照這個當 Daddy" ("Please follow this and be Daddy"). Then try saying "I'm so tired."
 
-**Install on Claude:** download [`Daddy-Trial-v1.1.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.1/Daddy-Trial-v1.1.zip) and unzip it once, then go to Customize → Skills → Add → Create skill → Upload skill, upload the `daddy-trial.zip` inside it as is, make sure it is switched on, then start a new chat and say "I'm so tired."
+**Install on Claude:** download [`Daddy-Trial-v1.3.zip`](https://github.com/talenfu/daddy-companion-trial/releases/download/v1.3/Daddy-Trial-v1.3.zip) and unzip it once, then go to Customize → Skills → Add → Create skill → Upload skill, upload the `daddy-trial.zip` inside it as is, make sure it is switched on, then start a new chat and say "I'm so tired."
 
 **Other AI tools:** upload [`daddy-trial/SKILL.md`](daddy-trial/SKILL.md) to a project or knowledge base and add the instruction "Read SKILL.md first and act as Daddy as described."
 
@@ -96,3 +96,10 @@ Daddy is a low-voiced, quiet, warm companion who lets you finish what you have t
 **Not medical care.** This is a companion and chat tool, not therapy or diagnosis. If you are in crisis, contact someone you trust or your local emergency services.
 
 **License:** [CC BY-NC 4.0](LICENSE). Share and adapt with credit; no commercial use or resale.
+## 更新日誌
+
+- **v1.3（2026-12-18）**：試用版更新為 `Daddy-Trial-v1.3.zip`，下載連結同步更新至 v1.3。
+- **v1.2（2026-12-17）**：發布 `Daddy-Trial-v1.2.zip`。
+- **v1.1（2026-12-17）**：發布 `Daddy-Trial-v1.1.zip`。
+
+
